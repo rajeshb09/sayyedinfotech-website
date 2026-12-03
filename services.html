@@ -1,1 +1,871 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#06152b"><title>Services | Sayyed Infotech</title><link rel="stylesheet" href="assets/style.css"><script defer src="assets/site.js"></script></head><body data-page="services"><div id="app"></div></body></html>
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Services — Sayyedinfotech</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          'accent': 'var(--color-accent)',
+          'accent-active': 'var(--color-accent-active)',
+          'accent-hover': 'var(--color-accent-hover)',
+          'background': 'var(--color-background)',
+          'border': 'var(--color-border)',
+          'cta': 'var(--color-cta)',
+          'danger': 'var(--color-danger)',
+          'focus-ring': 'var(--color-focus-ring)',
+          'info': 'var(--color-info)',
+          'ink': 'var(--color-ink)',
+          'link': 'var(--color-link)',
+          'link-hover': 'var(--color-link-hover)',
+          'muted': 'var(--color-muted)',
+          'on-accent': 'var(--color-on-accent)',
+          'on-dark': 'var(--color-on-dark)',
+          'on-primary': 'var(--color-on-primary)',
+          'on-surface': 'var(--color-on-surface)',
+          'primary': 'var(--color-primary)',
+          'primary-active': 'var(--color-primary-active)',
+          'primary-hover': 'var(--color-primary-hover)',
+          'secondary': 'var(--color-secondary)',
+          'success': 'var(--color-success)',
+          'surface': 'var(--color-surface)',
+          'surface-1': 'var(--color-surface-1)',
+          'surface-2': 'var(--color-surface-2)',
+          'text': 'var(--color-text)',
+          'text-muted': 'var(--color-text-muted)',
+          'warning': 'var(--color-warning)',
+        },
+        fontFamily: {
+          heading: ['var(--font-heading)'],
+          body: ['var(--font-body)'],
+        },
+      },
+    },
+  };
+</script>
+<link href="./styles/globals.css" rel="stylesheet">
+  <link href="./styles/first-screen.css" rel="stylesheet">
+  <script>
+    window.addEventListener('error', function (e) {
+      var script = document.currentScript;
+      var host = script && script.closest ? script.closest('[data-tt-component]') : null;
+      if (!host) return;
+      var err = e.error instanceof Error ? e.error : new Error(String(e.message));
+      var report = { component: host.getAttribute('data-tt-component') || '', file: host.getAttribute('data-tt-file') || '', message: err.message, stack: err.stack || '' };
+      (window.__ttBoundaryErrors = window.__ttBoundaryErrors || []).push(report);
+      console.error('[tt-boundary] ' + report.component + ' (' + report.file + '): ' + report.message);
+      host.setAttribute('data-tt-boundary-error', report.component);
+      e.preventDefault();
+    });
+  </script>
+  <script src="./site-enhancements.js" defer></script>
+</head>
+<body class="antialiased">
+<div data-tt-component="Navigation" data-tt-file="src/components/Navigation.html" style="display:contents">
+<header class="tt-fs tt-fs-header">
+  <div class="tt-fs-header__inner">
+    <a class="tt-fs-brand" href="index.html">
+      <span class="tt-fs-brand__mark" aria-hidden="true"><img src="./assets/sayyedinfotech-logo.png" alt="" class="site-logo"></span>
+      <span class="tt-fs-brand__name">Sayyedinfotech</span>
+    </a>
+
+    <button class="tt-fs-nav__toggle" type="button" aria-expanded="false" aria-controls="tt-fs-nav-menu" onclick="var m=document.getElementById('tt-fs-nav-menu');var o=this.getAttribute('aria-expanded')==='true';this.setAttribute('aria-expanded',o?'false':'true');if(m){m.classList.toggle('tt-fs-nav__menu--open',!o);}">
+      <span class="tt-fs-nav__toggle-bars" aria-hidden="true"></span>
+      <span class="tt-fs-nav__toggle-text">Menu</span>
+    </button>
+
+    <nav class="tt-fs-nav" aria-label="Main">
+      <ul class="tt-fs-nav__menu" id="tt-fs-nav-menu">
+        <li class="tt-fs-nav__item"><a class="tt-fs-nav__link" href="index.html">Home</a></li>
+        <li class="tt-fs-nav__item"><a class="tt-fs-nav__link" href="services.html">Services</a></li>
+        <li class="tt-fs-nav__item"><a class="tt-fs-nav__link" href="support.html">Support</a></li>
+        <li class="tt-fs-nav__item"><a class="tt-fs-nav__link" href="ai-assistant.html">AI Assistant</a></li>
+        <li class="tt-fs-nav__item"><a class="tt-fs-nav__link" href="client-portal.html">Client Portal</a></li>
+        <li class="tt-fs-nav__item"><a class="tt-fs-nav__link" href="book-a-call.html">Book a Call</a></li>
+        <li class="tt-fs-nav__item"><a class="tt-fs-nav__link" href="contact.html">Contact</a></li>
+      </ul>
+      <a class="tt-fs-nav__cta" href="tel:+919987211223">Call 9987211223</a>
+    </nav>
+  </div>
+</header>
+</div>
+<div class="tt-page" data-tt-route="services">
+  <div class="tt-area tt-area--center">
+      <div class="tt-region">
+        <div data-tt-section="services" data-tt-component="Services" data-tt-file="src/components/Services.html"><section class="bg-[var(--color-surface)] px-6 py-20" id="services">
+  <div class="mx-auto max-w-6xl">
+    <div class="reveal">
+      <p class="text-sm font-semibold uppercase tracking-[0.18em] text-[var(--color-primary)]">Services</p>
+      <h1 class="mt-3 max-w-[18ch] font-[var(--font-heading)] text-4xl leading-tight text-[var(--color-ink)] sm:text-5xl">
+        IT support that keeps your business running
+      </h1>
+      <p class="mt-5 max-w-[62ch] text-lg leading-relaxed text-[var(--color-secondary)]">
+        From helpdesk and network monitoring to cybersecurity, cloud and AI automation — Sayyedinfotech covers the technology your team relies on every day.
+      </p>
+    </div>
+
+    <div class="stagger mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      <article style="--i:0" class="group flex flex-col rounded-[var(--radius-card)] bg-[var(--color-surface)] p-6 shadow-[var(--shadow-md)] transition-transform duration-200 ease-out hover:-translate-y-1">
+        <span class="inline-flex h-11 w-11 items-center justify-center rounded-[var(--radius-control)] bg-[var(--color-surface-2)] text-[var(--color-primary)]">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3v3" />
+            <path d="M12 18v3" />
+            <path d="M3 12h3" />
+            <path d="M18 12h3" />
+            <circle cx="12" cy="12" r="4" />
+          </svg>
+        </span>
+        <h2 class="mt-5 font-[var(--font-heading)] text-xl text-[var(--color-ink)]">IT support &amp; helpdesk</h2>
+        <p class="mt-3 flex-1 leading-relaxed text-[var(--color-secondary)]">
+          Raise and track support tickets, get clear status updates and work with technicians who know your setup.
+        </p>
+        <a href="./support.html" class="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-[var(--color-primary)] underline-offset-4 transition-colors duration-150 hover:text-[var(--color-accent)] hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] focus-visible:ring-offset-2">
+          Open the helpdesk
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12h14" />
+            <path d="m13 6 6 6-6 6" />
+          </svg>
+        </a>
+      </article>
+
+      <article style="--i:1" class="group flex flex-col rounded-[var(--radius-card)] bg-[var(--color-surface)] p-6 shadow-[var(--shadow-md)] transition-transform duration-200 ease-out hover:-translate-y-1">
+        <span class="inline-flex h-11 w-11 items-center justify-center rounded-[var(--radius-control)] bg-[var(--color-surface-2)] text-[var(--color-primary)]">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="4" width="18" height="6" rx="2" />
+            <rect x="3" y="14" width="18" height="6" rx="2" />
+            <path d="M7 7h.01" />
+            <path d="M7 17h.01" />
+          </svg>
+        </span>
+        <h2 class="mt-5 font-[var(--font-heading)] text-xl text-[var(--color-ink)]">Network setup &amp; monitoring</h2>
+        <p class="mt-3 flex-1 leading-relaxed text-[var(--color-secondary)]">
+          Design, install and monitor your network so connectivity issues are caught before they affect your team.
+        </p>
+        <a href="./contact.html" class="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-[var(--color-primary)] underline-offset-4 transition-colors duration-150 hover:text-[var(--color-accent)] hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] focus-visible:ring-offset-2">
+          Plan a network review
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12h14" />
+            <path d="m13 6 6 6-6 6" />
+          </svg>
+        </a>
+      </article>
+
+      <article style="--i:2" class="group flex flex-col rounded-[var(--radius-card)] bg-[var(--color-surface)] p-6 shadow-[var(--shadow-md)] transition-transform duration-200 ease-out hover:-translate-y-1">
+        <span class="inline-flex h-11 w-11 items-center justify-center rounded-[var(--radius-control)] bg-[var(--color-surface-2)] text-[var(--color-primary)]">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z" />
+            <path d="m9 12 2 2 4-4" />
+          </svg>
+        </span>
+        <h2 class="mt-5 font-[var(--font-heading)] text-xl text-[var(--color-ink)]">Cybersecurity &amp; cloud</h2>
+        <p class="mt-3 flex-1 leading-relaxed text-[var(--color-secondary)]">
+          Harden your systems, manage cloud environments and keep data protected with practical security measures.
+        </p>
+        <a href="./contact.html" class="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-[var(--color-primary)] underline-offset-4 transition-colors duration-150 hover:text-[var(--color-accent)] hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] focus-visible:ring-offset-2">
+          Discuss security
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12h14" />
+            <path d="m13 6 6 6-6 6" />
+          </svg>
+        </a>
+      </article>
+
+      <article style="--i:3" class="group flex flex-col rounded-[var(--radius-card)] bg-[var(--color-surface)] p-6 shadow-[var(--shadow-md)] transition-transform duration-200 ease-out hover:-translate-y-1">
+        <span class="inline-flex h-11 w-11 items-center justify-center rounded-[var(--radius-control)] bg-[var(--color-surface-2)] text-[var(--color-primary)]">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a4 4 0 0 0-4 4v2a4 4 0 0 0 0 8v2a4 4 0 0 0 8 0v-2a4 4 0 0 0 0-8V7a4 4 0 0 0-4-4Z" />
+            <path d="M9 9h6" />
+            <path d="M9 15h6" />
+          </svg>
+        </span>
+        <h2 class="mt-5 font-[var(--font-heading)] text-xl text-[var(--color-ink)]">AI chatbots &amp; automation</h2>
+        <p class="mt-3 flex-1 leading-relaxed text-[var(--color-secondary)]">
+          Deploy assistants that answer common requests, route tickets and free your team for higher-value work.
+        </p>
+        <a href="./ai-assistant.html" class="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-[var(--color-primary)] underline-offset-4 transition-colors duration-150 hover:text-[var(--color-accent)] hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] focus-visible:ring-offset-2">
+          Chat with the assistant
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12h14" />
+            <path d="m13 6 6 6-6 6" />
+          </svg>
+        </a>
+      </article>
+
+      <article style="--i:4" class="group flex flex-col rounded-[var(--radius-card)] bg-[var(--color-surface)] p-6 shadow-[var(--shadow-md)] transition-transform duration-200 ease-out hover:-translate-y-1">
+        <span class="inline-flex h-11 w-11 items-center justify-center rounded-[var(--radius-control)] bg-[var(--color-surface-2)] text-[var(--color-primary)]">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="2" />
+            <path d="M3 9h18" />
+            <path d="M9 21V9" />
+          </svg>
+        </span>
+        <h2 class="mt-5 font-[var(--font-heading)] text-xl text-[var(--color-ink)]">Client portal &amp; reporting</h2>
+        <p class="mt-3 flex-1 leading-relaxed text-[var(--color-secondary)]">
+          Sign in to view projects, download files and follow the status of every request in one place.
+        </p>
+        <a href="./client-portal.html" class="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-[var(--color-primary)] underline-offset-4 transition-colors duration-150 hover:text-[var(--color-accent)] hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] focus-visible:ring-offset-2">
+          Go to the portal
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12h14" />
+            <path d="m13 6 6 6-6 6" />
+          </svg>
+        </a>
+      </article>
+
+      <article style="--i:5" class="group flex flex-col rounded-[var(--radius-card)] bg-[var(--color-surface)] p-6 shadow-[var(--shadow-md)] transition-transform duration-200 ease-out hover:-translate-y-1">
+        <span class="inline-flex h-11 w-11 items-center justify-center rounded-[var(--radius-control)] bg-[var(--color-surface-2)] text-[var(--color-primary)]">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 8v4l3 2" />
+            <circle cx="12" cy="12" r="9" />
+          </svg>
+        </span>
+        <h2 class="mt-5 font-[var(--font-heading)] text-xl text-[var(--color-ink)]">Book a consultation</h2>
+        <p class="mt-3 flex-1 leading-relaxed text-[var(--color-secondary)]">
+          Talk through your goals with an engineer and get a clear plan, timeline and next steps.
+        </p>
+        <a href="./book-a-call.html" class="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-[var(--color-primary)] underline-offset-4 transition-colors duration-150 hover:text-[var(--color-accent)] hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] focus-visible:ring-offset-2">
+          Book a call
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12h14" />
+            <path d="m13 6 6 6-6 6" />
+          </svg>
+        </a>
+      </article>
+    </div>
+
+    <div class="reveal mt-14 rounded-[var(--radius-card)] bg-[var(--color-secondary)] p-8 sm:p-10">
+      <div class="max-w-2xl">
+        <h2 class="font-[var(--font-heading)] text-2xl text-[var(--color-on-dark)] sm:text-3xl">
+          Not sure where to start?
+        </h2>
+        <p class="mt-4 leading-relaxed text-[var(--color-on-dark)]">
+          Tell us what is slowing your team down. We will review your setup and recommend the right mix of support, security and automation.
+        </p>
+        <div class="mt-7 flex flex-wrap gap-3">
+          <a href="./contact.html" class="inline-flex min-h-[44px] items-center justify-center rounded-[var(--radius-control)] bg-[var(--color-primary)] px-6 py-3 text-sm font-semibold text-[var(--color-on-primary)] transition-colors duration-150 hover:bg-[var(--color-accent)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-on-dark)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--color-secondary)] active:scale-[0.98]">
+            Send an enquiry
+          </a>
+          <a href="./book-a-call.html" class="inline-flex min-h-[44px] items-center justify-center rounded-[var(--radius-control)] border border-[rgb(255_255_255/0.4)] px-6 py-3 text-sm font-semibold text-[var(--color-on-dark)] transition-colors duration-150 hover:bg-[rgb(255_255_255/0.1)] hover:text-[var(--color-on-dark)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-on-dark)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--color-secondary)] active:scale-[0.98]">
+            Book a call
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    var section = document.getElementById('services');
+    if (!section) return;
+
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      var all = section.querySelectorAll('.reveal, .stagger');
+      for (var i = 0; i < all.length; i++) all[i].classList.add('in-view');
+      return;
+    }
+
+    var targets = section.querySelectorAll('.reveal, .stagger');
+    if (!targets.length) return;
+
+    if (!('IntersectionObserver' in window)) {
+      for (var j = 0; j < targets.length; j++) targets[j].classList.add('in-view');
+      return;
+    }
+
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in-view');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15, rootMargin: '0px 0px -10% 0px' });
+
+    for (var k = 0; k < targets.length; k++) io.observe(targets[k]);
+  });
+</script></div>
+      </div>
+  </div>
+</div>
+<div data-tt-component="Footer" data-tt-file="src/components/Footer.html" style="display:contents">
+<footer id="footer" class="w-full bg-[var(--color-surface)] border-t border-[var(--color-border)]">
+  <div class="mx-auto max-w-6xl px-6 py-12 md:py-16">
+
+    <!-- Top: brand + link columns -->
+    <div class="grid grid-cols-1 gap-10 md:grid-cols-12 md:gap-8">
+
+      <!-- Brand + service summary -->
+      <div class="md:col-span-5 lg:col-span-4">
+        <a href="./index.html" class="inline-block text-[var(--color-ink)] font-[var(--font-heading)] text-xl tracking-tight">
+          Sayyedinfotech
+        </a>
+        <p class="mt-4 text-sm leading-relaxed text-[var(--color-secondary)] max-w-xs">
+          IT services for international clients
+        </p>
+        <p class="mt-3 text-sm leading-relaxed text-[var(--color-secondary)] max-w-xs">
+          Online Business Project
+        </p>
+
+        <!-- Service summary line -->
+        <p class="mt-6 text-xs leading-relaxed text-[var(--color-secondary)] max-w-xs">
+          IT support and helpdesk, network setup and monitoring, AI chatbots and automation, cybersecurity and cloud services.
+        </p>
+      </div>
+
+      <!-- Destination links -->
+      <nav class="md:col-span-7 lg:col-span-8" aria-label="Footer navigation">
+        <div class="grid grid-cols-2 gap-x-8 gap-y-3 sm:grid-cols-3">
+
+          <a href="./index.html"
+             class="text-sm text-[var(--color-secondary)] hover:text-[var(--color-primary)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-accent)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--color-surface)] rounded-[var(--radius-control)] transition-colors duration-150">
+            Home
+          </a>
+
+          <a href="./services.html"
+             class="text-sm text-[var(--color-secondary)] hover:text-[var(--color-primary)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-accent)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--color-surface)] rounded-[var(--radius-control)] transition-colors duration-150">
+            Services
+          </a>
+
+          <a href="./support.html"
+             class="text-sm text-[var(--color-secondary)] hover:text-[var(--color-primary)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-accent)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--color-surface)] rounded-[var(--radius-control)] transition-colors duration-150">
+            Support
+          </a>
+
+          <a href="./ai-assistant.html"
+             class="text-sm text-[var(--color-secondary)] hover:text-[var(--color-primary)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-accent)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--color-surface)] rounded-[var(--radius-control)] transition-colors duration-150">
+            AI Assistant
+          </a>
+
+          <a href="./client-portal.html"
+             class="text-sm text-[var(--color-secondary)] hover:text-[var(--color-primary)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-accent)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--color-surface)] rounded-[var(--radius-control)] transition-colors duration-150">
+            Client Portal
+          </a>
+
+          <a href="./book-a-call.html"
+             class="text-sm text-[var(--color-secondary)] hover:text-[var(--color-primary)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-accent)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--color-surface)] rounded-[var(--radius-control)] transition-colors duration-150">
+            Book a Call
+          </a>
+
+          <a href="./contact.html"
+             class="text-sm text-[var(--color-secondary)] hover:text-[var(--color-primary)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-accent)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--color-surface)] rounded-[var(--radius-control)] transition-colors duration-150">
+            Contact
+          </a>
+
+        </div>
+
+        <!-- Timezone / communication reassurance -->
+        <p class="mt-8 text-xs leading-relaxed text-[var(--color-secondary)]">
+          Working across time zones — we reply within one business day.
+        </p>
+      </nav>
+
+    </div>
+
+    <!-- Bottom: copyright -->
+    <div class="mt-10 pt-6 border-t border-[var(--color-border)] flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+      <p class="text-xs text-[var(--color-secondary)]">
+        &copy; <span id="footer-year">2025</span> Sayyedinfotech. All rights reserved.
+      </p>
+      <p class="text-xs text-[var(--color-secondary)]">
+        Online Business Project — IT services for international clients
+      </p>
+    </div>
+
+  </div>
+</footer>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    var footer = document.getElementById('footer');
+    if (!footer) return;
+
+    var yearEl = footer.querySelector('#footer-year');
+    if (yearEl) {
+      yearEl.textContent = String(new Date().getFullYear());
+    }
+  });
+</script>
+</div>
+<div data-tt-component="AiChatDrawer" data-tt-file="src/components/AiChatDrawer.html" style="display:contents">
+<section class="hidden" aria-hidden="true" id="aichatdrawer">
+  <div id="ai-chat-drawer-backdrop" class="fixed inset-0 z-50 bg-[var(--color-ink)]/40 opacity-0 transition-opacity duration-200" data-state="closed"></div>
+
+  <aside id="ai-chat-drawer-panel" role="dialog" aria-modal="true" aria-labelledby="ai-chat-drawer-title"
+    class="fixed right-0 top-0 z-50 flex h-full w-full max-w-md translate-x-full flex-col bg-[var(--color-surface)] shadow-[var(--shadow-md,0_10px_30px_rgba(28,26,23,0.15))] transition-transform duration-300 ease-out"
+    data-state="closed">
+
+    <header class="flex items-start justify-between gap-4 border-b border-[var(--color-border)] px-5 py-4">
+      <div class="min-w-0">
+        <h2 id="ai-chat-drawer-title" class="font-[var(--font-heading)] text-lg text-[var(--color-ink)]">
+          AI assistant
+        </h2>
+        <p class="mt-1 text-sm text-[var(--color-ink)]/70">
+          Ask about our AI project work or hand off to a human.
+        </p>
+      </div>
+      <button type="button" id="ai-chat-drawer-close" aria-label="Close AI assistant"
+        class="inline-flex h-11 w-11 shrink-0 cursor-pointer items-center justify-center rounded-[var(--radius-control,8px)] text-[var(--color-ink)] transition-colors duration-150 hover:bg-[var(--color-border)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] active:scale-95">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </header>
+
+    <div id="ai-chat-drawer-log" class="flex-1 space-y-3 overflow-y-auto px-5 py-4" aria-live="polite" aria-label="Conversation">
+      <div class="max-w-[85%] rounded-[var(--radius-card,12px)] bg-[var(--color-border)]/50 px-4 py-3">
+        <p class="text-sm leading-relaxed text-[var(--color-ink)]">
+          Hi, I am the Sayyedinfotech assistant. I can help with our AI project work, or connect you with a person.
+        </p>
+      </div>
+    </div>
+
+    <div id="ai-chat-drawer-handoff" class="hidden border-t border-[var(--color-border)] px-5 py-3">
+      <p class="text-sm text-[var(--color-ink)]/70">
+        A human agent will continue this conversation. You can also
+        <a href="./support.html" class="font-medium text-[var(--color-primary)] underline underline-offset-2 hover:text-[var(--color-accent)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)]">raise a support ticket</a>.
+      </p>
+    </div>
+
+    <form id="ai-chat-drawer-form" class="border-t border-[var(--color-border)] px-5 py-4" novalidate>
+      <label for="ai-chat-drawer-input" class="mb-2 block text-sm font-medium text-[var(--color-ink)]">
+        Your message
+      </label>
+      <div class="flex items-end gap-2">
+        <textarea id="ai-chat-drawer-input" name="message" rows="2" required
+          placeholder="Type your message..."
+          class="min-h-[44px] w-full resize-none rounded-[var(--radius-control,8px)] border border-[var(--color-border)] bg-[var(--color-surface)] px-3 py-2 text-sm text-[var(--color-ink)] placeholder:text-[var(--color-ink)]/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)]"></textarea>
+        <button type="submit" id="ai-chat-drawer-send"
+          class="inline-flex h-11 shrink-0 cursor-pointer items-center justify-center gap-2 rounded-[var(--radius-control,8px)] bg-[var(--color-primary)] px-4 text-sm font-medium text-[var(--color-on-primary,#FFFFFF)] transition-colors duration-150 hover:bg-[var(--color-accent)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--color-surface)] active:scale-95 disabled:cursor-not-allowed disabled:opacity-60">
+          <span id="ai-chat-drawer-send-label">Send</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="22" y1="2" x2="11" y2="13"></line>
+            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+          </svg>
+        </button>
+      </div>
+      <div class="mt-3 flex flex-wrap items-center justify-between gap-2">
+        <button type="button" id="ai-chat-drawer-handoff-btn"
+          class="cursor-pointer rounded-[var(--radius-control,8px)] border border-[var(--color-border)] bg-transparent px-3 py-2 text-sm font-medium text-[var(--color-ink)] transition-colors duration-150 hover:bg-[var(--color-border)]/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] active:scale-95">
+          Talk to a human
+        </button>
+        <a href="./book-a-call.html"
+          class="text-sm font-medium text-[var(--color-primary)] underline underline-offset-2 hover:text-[var(--color-accent)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)]">
+          Book a call
+        </a>
+      </div>
+    </form>
+  </aside>
+</section>
+
+<script>
+  (function () {
+    "use strict";
+
+    var OVERLAY_KEY = "ai_assistant_chat";
+
+    function getOverlayApi() {
+      if (typeof window === "undefined") return null;
+      var api = window.__overlayApi || window.overlayApi || null;
+      if (api && typeof api.isOverlayOpen === "function" && typeof api.closeOverlay === "function") {
+        return api;
+      }
+      return null;
+    }
+
+    function boot() {
+      var section = document.getElementById("ai-chat-drawer");
+      if (!section) return;
+
+      var backdrop = document.getElementById("ai-chat-drawer-backdrop");
+      var panel = document.getElementById("ai-chat-drawer-panel");
+      var closeBtn = document.getElementById("ai-chat-drawer-close");
+      var form = document.getElementById("ai-chat-drawer-form");
+      var input = document.getElementById("ai-chat-drawer-input");
+      var sendBtn = document.getElementById("ai-chat-drawer-send");
+      var sendLabel = document.getElementById("ai-chat-drawer-send-label");
+      var log = document.getElementById("ai-chat-drawer-log");
+      var handoffBtn = document.getElementById("ai-chat-drawer-handoff-btn");
+      var handoffNote = document.getElementById("ai-chat-drawer-handoff");
+
+      if (!backdrop || !panel || !closeBtn || !form || !input || !sendBtn || !log) return;
+
+      var isOpen = false;
+      var busy = false;
+
+      function setOpen(open) {
+        isOpen = open;
+        if (open) {
+          section.classList.remove("hidden");
+          section.setAttribute("aria-hidden", "false");
+          backdrop.setAttribute("data-state", "open");
+          panel.setAttribute("data-state", "open");
+          backdrop.classList.remove("opacity-0");
+          panel.classList.remove("translate-x-full");
+          window.requestAnimationFrame(function () {
+            if (input && typeof input.focus === "function") input.focus();
+          });
+        } else {
+          backdrop.setAttribute("data-state", "closed");
+          panel.setAttribute("data-state", "closed");
+          backdrop.classList.add("opacity-0");
+          panel.classList.add("translate-x-full");
+          window.setTimeout(function () {
+            if (!isOpen) {
+              section.classList.add("hidden");
+              section.setAttribute("aria-hidden", "true");
+            }
+          }, 300);
+        }
+      }
+
+      function close() {
+        var api = getOverlayApi();
+        if (api && typeof api.closeOverlay === "function") {
+          api.closeOverlay(OVERLAY_KEY);
+        }
+        setOpen(false);
+      }
+
+      function appendMessage(text, role) {
+        var wrap = document.createElement("div");
+        wrap.className = role === "user"
+          ? "ml-auto max-w-[85%] rounded-[var(--radius-card,12px)] bg-[var(--color-primary)] px-4 py-3"
+          : "max-w-[85%] rounded-[var(--radius-card,12px)] bg-[var(--color-border)]/50 px-4 py-3";
+        var p = document.createElement("p");
+        p.className = role === "user"
+          ? "text-sm leading-relaxed text-[var(--color-on-primary,#FFFFFF)]"
+          : "text-sm leading-relaxed text-[var(--color-ink)]";
+        p.textContent = text;
+        wrap.appendChild(p);
+        log.appendChild(wrap);
+        log.scrollTop = log.scrollHeight;
+      }
+
+      function setBusy(value) {
+        busy = value;
+        sendBtn.disabled = value;
+        input.disabled = value;
+        if (sendLabel) sendLabel.textContent = value ? "Sending..." : "Send";
+      }
+
+      closeBtn.addEventListener("click", close);
+
+      backdrop.addEventListener("click", close);
+
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape" && isOpen) close();
+      });
+
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+        if (busy) return;
+        var value = (input.value || "").trim();
+        if (!value) return;
+        appendMessage(value, "user");
+        input.value = "";
+        setBusy(true);
+        window.setTimeout(function () {
+          setBusy(false);
+          appendMessage("Thanks. A Sayyedinfotech specialist will follow up shortly.", "assistant");
+        }, 600);
+      });
+
+      if (handoffBtn) {
+        handoffBtn.addEventListener("click", function () {
+          if (handoffNote) handoffNote.classList.remove("hidden");
+          appendMessage("Connecting you with a human agent...", "assistant");
+        });
+      }
+
+      var api = getOverlayApi();
+      if (api && typeof api.isOverlayOpen === "function" && api.isOverlayOpen(OVERLAY_KEY)) {
+        setOpen(true);
+      } else {
+        setOpen(false);
+      }
+    }
+
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", boot);
+    } else {
+      boot();
+    }
+  })();
+</script>
+</div>
+<div data-tt-component="TicketQuickRaise" data-tt-file="src/components/TicketQuickRaise.html" style="display:contents">
+<section class="hidden fixed inset-0 z-50 flex items-center justify-center p-4" aria-labelledby="quick-raise-title" role="dialog" aria-modal="true" id="ticketquickraise">
+  <!-- Backdrop -->
+  <div class="absolute inset-0 bg-[var(--color-ink)]/40 backdrop-blur-[2px]" data-overlay-backdrop></div>
+
+  <!-- Modal panel -->
+  <div class="relative w-full max-w-lg rounded-[var(--radius-panel)] bg-[var(--color-surface)] shadow-[var(--shadow-lg)] border border-[var(--color-border)]">
+    <!-- Header -->
+    <div class="flex items-start justify-between border-b border-[var(--color-border)] px-6 py-5">
+      <div>
+        <h2 id="quick-raise-title" class="font-[var(--font-heading)] text-xl text-[var(--color-ink)]">Raise a support ticket</h2>
+        <p class="mt-1 text-sm text-[var(--color-secondary)]">Tell us what you need and we’ll get back to you.</p>
+      </div>
+      <button type="button" class="flex h-9 w-9 items-center justify-center rounded-[var(--radius-control)] text-[var(--color-secondary)] transition-colors duration-150 hover:bg-[var(--color-border)] hover:text-[var(--color-ink)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--color-surface)]" data-overlay-close aria-label="Close dialog">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Form -->
+    <form id="quick-raise-form" class="px-6 py-5" novalidate>
+      <div class="space-y-4">
+        <!-- Subject -->
+        <div>
+          <label for="qr-subject" class="mb-1 block text-sm font-medium text-[var(--color-ink)]">Subject</label>
+          <input id="qr-subject" name="subject" type="text" required placeholder="Brief summary of the issue"
+            class="w-full rounded-[var(--radius-control)] border border-[var(--color-border)] bg-[var(--color-surface)] px-3 py-2 text-sm text-[var(--color-ink)] placeholder-[var(--color-secondary)] transition-colors duration-150 focus:border-[var(--color-primary)] focus:outline-none focus:ring-2 focus:ring-[var(--color-primary)]/30" />
+        </div>
+
+        <!-- Category -->
+        <div>
+          <label for="qr-category" class="mb-1 block text-sm font-medium text-[var(--color-ink)]">Category</label>
+          <select id="qr-category" name="category"
+            class="w-full rounded-[var(--radius-control)] border border-[var(--color-border)] bg-[var(--color-surface)] px-3 py-2 text-sm text-[var(--color-ink)] transition-colors duration-150 focus:border-[var(--color-primary)] focus:outline-none focus:ring-2 focus:ring-[var(--color-primary)]/30">
+            <option value="">Select a category</option>
+            <option value="hardware">Hardware</option>
+            <option value="software">Software</option>
+            <option value="network">Network</option>
+            <option value="security">Security</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+
+        <!-- Priority -->
+        <div>
+          <span class="mb-1 block text-sm font-medium text-[var(--color-ink)]">Priority</span>
+          <div class="flex flex-wrap gap-2" role="radiogroup" aria-label="Priority">
+            <label class="flex cursor-pointer items-center gap-2 rounded-[var(--radius-control)] border border-[var(--color-border)] bg-[var(--color-surface)] px-3 py-1.5 text-sm text-[var(--color-ink)] transition-colors duration-150 has-[:checked]:border-[var(--color-primary)] has-[:checked]:bg-[var(--color-primary)]/10">
+              <input type="radio" name="priority" value="low" class="accent-[var(--color-primary)]" />
+              Low
+            </label>
+            <label class="flex cursor-pointer items-center gap-2 rounded-[var(--radius-control)] border border-[var(--color-border)] bg-[var(--color-surface)] px-3 py-1.5 text-sm text-[var(--color-ink)] transition-colors duration-150 has-[:checked]:border-[var(--color-primary)] has-[:checked]:bg-[var(--color-primary)]/10">
+              <input type="radio" name="priority" value="medium" class="accent-[var(--color-primary)]" checked />
+              Medium
+            </label>
+            <label class="flex cursor-pointer items-center gap-2 rounded-[var(--radius-control)] border border-[var(--color-border)] bg-[var(--color-surface)] px-3 py-1.5 text-sm text-[var(--color-ink)] transition-colors duration-150 has-[:checked]:border-[var(--color-primary)] has-[:checked]:bg-[var(--color-primary)]/10">
+              <input type="radio" name="priority" value="high" class="accent-[var(--color-primary)]" />
+              High
+            </label>
+            <label class="flex cursor-pointer items-center gap-2 rounded-[var(--radius-control)] border border-[var(--color-border)] bg-[var(--color-surface)] px-3 py-1.5 text-sm text-[var(--color-ink)] transition-colors duration-150 has-[:checked]:border-[var(--color-primary)] has-[:checked]:bg-[var(--color-primary)]/10">
+              <input type="radio" name="priority" value="urgent" class="accent-[var(--color-primary)]" />
+              Urgent
+            </label>
+          </div>
+        </div>
+
+        <!-- Description -->
+        <div>
+          <label for="qr-description" class="mb-1 block text-sm font-medium text-[var(--color-ink)]">Description</label>
+          <textarea id="qr-description" name="description" rows="3" required placeholder="Describe what’s happening, any error messages, and what you’ve already tried."
+            class="w-full resize-y rounded-[var(--radius-control)] border border-[var(--color-border)] bg-[var(--color-surface)] px-3 py-2 text-sm text-[var(--color-ink)] placeholder-[var(--color-secondary)] transition-colors duration-150 focus:border-[var(--color-primary)] focus:outline-none focus:ring-2 focus:ring-[var(--color-primary)]/30"></textarea>
+        </div>
+      </div>
+
+      <!-- Actions -->
+      <div class="mt-6 flex flex-col-reverse gap-3 sm:flex-row sm:justify-end">
+        <button type="button" class="inline-flex items-center justify-center rounded-[var(--radius-control)] border border-[var(--color-border)] bg-transparent px-4 py-2 text-sm font-medium text-[var(--color-ink)] transition-colors duration-150 hover:bg-[var(--color-border)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--color-surface)]" data-overlay-close>
+          Cancel
+        </button>
+        <button type="submit" class="inline-flex items-center justify-center rounded-[var(--radius-control)] bg-[var(--color-primary)] px-4 py-2 text-sm font-medium text-[var(--color-on-primary)] transition-colors duration-150 hover:bg-[var(--color-accent)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--color-surface)] active:scale-[0.98]" data-submit-btn>
+          <span data-btn-label>Submit ticket</span>
+          <svg data-spinner class="ml-2 hidden h-4 w-4 animate-spin" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4" class="opacity-25"></circle>
+            <path d="M4 12a8 8 0 018-8v4a4 4 0 00-4 4H4z" fill="currentColor" class="opacity-75"></path>
+          </svg>
+        </button>
+      </div>
+    </form>
+
+    <!-- Success message (hidden initially) -->
+    <div data-success-message class="hidden px-6 pb-6 text-center">
+      <div class="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-[var(--color-primary)]/10">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--color-primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="20 6 9 17 4 12"></polyline>
+        </svg>
+      </div>
+      <p class="mt-3 text-sm font-medium text-[var(--color-ink)]">Ticket submitted</p>
+      <p class="mt-1 text-sm text-[var(--color-secondary)]">We’ve received your request and will follow up shortly.</p>
+    </div>
+  </div>
+</section>
+
+<script>
+  (function () {
+    var SECTION_ID = 'ticket-quick-raise';
+    var OVERLAY_KEY = 'ticket_quick_raise';
+
+    function getOverlay() {
+      if (typeof window.useOverlay === 'function') {
+        return window.useOverlay();
+      }
+      return null;
+    }
+
+    function getPortal() {
+      if (typeof window.useClientPortal === 'function') {
+        return window.useClientPortal();
+      }
+      return null;
+    }
+
+    function open() {
+      var section = document.getElementById(SECTION_ID);
+      if (!section) return;
+      section.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+      var firstInput = section.querySelector('input, select, textarea');
+      if (firstInput && typeof firstInput.focus === 'function') {
+        setTimeout(function () { firstInput.focus(); }, 50);
+      }
+    }
+
+    function close() {
+      var section = document.getElementById(SECTION_ID);
+      if (!section) return;
+      section.classList.add('hidden');
+      document.body.style.overflow = '';
+      var overlay = getOverlay();
+      if (overlay && typeof overlay.closeOverlay === 'function') {
+        overlay.closeOverlay(OVERLAY_KEY);
+      }
+    }
+
+    function showSuccess() {
+      var section = document.getElementById(SECTION_ID);
+      if (!section) return;
+      var form = section.querySelector('#quick-raise-form');
+      var success = section.querySelector('[data-success-message]');
+      if (form) form.classList.add('hidden');
+      if (success) success.classList.remove('hidden');
+      setTimeout(function () {
+        close();
+        if (form) form.classList.remove('hidden');
+        if (success) success.classList.add('hidden');
+      }, 2200);
+    }
+
+    function handleSubmit(e) {
+      e.preventDefault();
+      var section = document.getElementById(SECTION_ID);
+      if (!section) return;
+      var form = section.querySelector('#quick-raise-form');
+      if (!form) return;
+      var submitBtn = form.querySelector('[data-submit-btn]');
+      var btnLabel = form.querySelector('[data-btn-label]');
+      var spinner = form.querySelector('[data-spinner]');
+
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.classList.add('opacity-70', 'cursor-not-allowed');
+      }
+      if (btnLabel) btnLabel.textContent = 'Submitting...';
+      if (spinner) spinner.classList.remove('hidden');
+
+      setTimeout(function () {
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          submitBtn.classList.remove('opacity-70', 'cursor-not-allowed');
+        }
+        if (btnLabel) btnLabel.textContent = 'Submit ticket';
+        if (spinner) spinner.classList.add('hidden');
+        showSuccess();
+      }, 900);
+    }
+
+    function init() {
+      var section = document.getElementById(SECTION_ID);
+      if (!section) return;
+
+      // Close buttons
+      var closeBtns = section.querySelectorAll('[data-overlay-close]');
+      closeBtns.forEach(function (btn) {
+        btn.addEventListener('click', close);
+      });
+
+      // Backdrop click
+      var backdrop = section.querySelector('[data-overlay-backdrop]');
+      if (backdrop) {
+        backdrop.addEventListener('click', close);
+      }
+
+      // Escape key
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && !section.classList.contains('hidden')) {
+          close();
+        }
+      });
+
+      // Form submit
+      var form = section.querySelector('#quick-raise-form');
+      if (form) {
+        form.addEventListener('submit', handleSubmit);
+      }
+
+      // Focus trap (basic)
+      section.addEventListener('keydown', function (e) {
+        if (e.key !== 'Tab') return;
+        var focusable = section.querySelectorAll('button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])');
+        if (focusable.length === 0) return;
+        var first = focusable[0];
+        var last = focusable[focusable.length - 1];
+        if (e.shiftKey && document.activeElement === first) {
+          e.preventDefault();
+          last.focus();
+        } else if (!e.shiftKey && document.activeElement === last) {
+          e.preventDefault();
+          first.focus();
+        }
+      });
+
+      // Subscribe to overlay state
+      var overlay = getOverlay();
+      if (overlay && typeof overlay.isOverlayOpen === 'function') {
+        if (overlay.isOverlayOpen(OVERLAY_KEY)) {
+          open();
+        }
+        if (typeof overlay.subscribe === 'function') {
+          overlay.subscribe(OVERLAY_KEY, function (isOpen) {
+            if (isOpen) open();
+            else close();
+          });
+        }
+      }
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', init);
+    } else {
+      init();
+    }
+  })();
+</script>
+</div>
+<script>
+  (function () {
+    var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var els = document.querySelectorAll(".reveal, .stagger");
+    if (reduce) { els.forEach(function (el) { el.classList.add("in-view"); }); return; }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add("in-view"); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.2, rootMargin: "0px 0px -10% 0px" });
+    els.forEach(function (el) { io.observe(el); });
+  })();
+</script>
+</body>
+</html>

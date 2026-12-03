@@ -1,0 +1,1112 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Client Portal — Sayyedinfotech</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          'accent': 'var(--color-accent)',
+          'accent-active': 'var(--color-accent-active)',
+          'accent-hover': 'var(--color-accent-hover)',
+          'background': 'var(--color-background)',
+          'border': 'var(--color-border)',
+          'cta': 'var(--color-cta)',
+          'danger': 'var(--color-danger)',
+          'focus-ring': 'var(--color-focus-ring)',
+          'info': 'var(--color-info)',
+          'ink': 'var(--color-ink)',
+          'link': 'var(--color-link)',
+          'link-hover': 'var(--color-link-hover)',
+          'muted': 'var(--color-muted)',
+          'on-accent': 'var(--color-on-accent)',
+          'on-dark': 'var(--color-on-dark)',
+          'on-primary': 'var(--color-on-primary)',
+          'on-surface': 'var(--color-on-surface)',
+          'primary': 'var(--color-primary)',
+          'primary-active': 'var(--color-primary-active)',
+          'primary-hover': 'var(--color-primary-hover)',
+          'secondary': 'var(--color-secondary)',
+          'success': 'var(--color-success)',
+          'surface': 'var(--color-surface)',
+          'surface-1': 'var(--color-surface-1)',
+          'surface-2': 'var(--color-surface-2)',
+          'text': 'var(--color-text)',
+          'text-muted': 'var(--color-text-muted)',
+          'warning': 'var(--color-warning)',
+        },
+        fontFamily: {
+          heading: ['var(--font-heading)'],
+          body: ['var(--font-body)'],
+        },
+      },
+    },
+  };
+</script>
+<link href="./styles/globals.css" rel="stylesheet">
+  <link href="./styles/first-screen.css" rel="stylesheet">
+  <script>
+    window.addEventListener('error', function (e) {
+      var script = document.currentScript;
+      var host = script && script.closest ? script.closest('[data-tt-component]') : null;
+      if (!host) return;
+      var err = e.error instanceof Error ? e.error : new Error(String(e.message));
+      var report = { component: host.getAttribute('data-tt-component') || '', file: host.getAttribute('data-tt-file') || '', message: err.message, stack: err.stack || '' };
+      (window.__ttBoundaryErrors = window.__ttBoundaryErrors || []).push(report);
+      console.error('[tt-boundary] ' + report.component + ' (' + report.file + '): ' + report.message);
+      host.setAttribute('data-tt-boundary-error', report.component);
+      e.preventDefault();
+    });
+  </script>
+  <script src="./site-enhancements.js" defer></script>
+</head>
+<body class="antialiased">
+<div data-tt-component="Navigation" data-tt-file="src/components/Navigation.html" style="display:contents">
+<header class="tt-fs tt-fs-header">
+  <div class="tt-fs-header__inner">
+    <a class="tt-fs-brand" href="index.html">
+      <span class="tt-fs-brand__mark" aria-hidden="true"><img src="./assets/sayyedinfotech-logo.png" alt="" class="site-logo"></span>
+      <span class="tt-fs-brand__name">Sayyedinfotech</span>
+    </a>
+
+    <button class="tt-fs-nav__toggle" type="button" aria-expanded="false" aria-controls="tt-fs-nav-menu" onclick="var m=document.getElementById('tt-fs-nav-menu');var o=this.getAttribute('aria-expanded')==='true';this.setAttribute('aria-expanded',o?'false':'true');if(m){m.classList.toggle('tt-fs-nav__menu--open',!o);}">
+      <span class="tt-fs-nav__toggle-bars" aria-hidden="true"></span>
+      <span class="tt-fs-nav__toggle-text">Menu</span>
+    </button>
+
+    <nav class="tt-fs-nav" aria-label="Main">
+      <ul class="tt-fs-nav__menu" id="tt-fs-nav-menu">
+        <li class="tt-fs-nav__item"><a class="tt-fs-nav__link" href="index.html">Home</a></li>
+        <li class="tt-fs-nav__item"><a class="tt-fs-nav__link" href="services.html">Services</a></li>
+        <li class="tt-fs-nav__item"><a class="tt-fs-nav__link" href="support.html">Support</a></li>
+        <li class="tt-fs-nav__item"><a class="tt-fs-nav__link" href="ai-assistant.html">AI Assistant</a></li>
+        <li class="tt-fs-nav__item"><a class="tt-fs-nav__link" href="client-portal.html">Client Portal</a></li>
+        <li class="tt-fs-nav__item"><a class="tt-fs-nav__link" href="book-a-call.html">Book a Call</a></li>
+        <li class="tt-fs-nav__item"><a class="tt-fs-nav__link" href="contact.html">Contact</a></li>
+      </ul>
+      <a class="tt-fs-nav__cta" href="tel:+919987211223">Call 9987211223</a>
+    </nav>
+  </div>
+</header>
+</div>
+<div class="tt-page" data-tt-route="client-portal">
+  <div class="tt-area tt-area--center">
+      <div class="tt-region">
+        <div data-tt-section="clientportal" data-tt-component="ClientPortal" data-tt-file="src/components/ClientPortal.html"><section class="bg-[var(--color-surface)] px-6 py-16 md:py-24" id="clientportal">
+  <div class="mx-auto max-w-6xl">
+
+    <!-- Page heading -->
+    <div class="max-w-[720px]">
+      <h1 class="font-[var(--font-heading)] text-3xl md:text-4xl lg:text-5xl text-[var(--color-ink)] leading-tight">
+        Sayyedinfotech Client Portal
+      </h1>
+      <p class="mt-4 font-[var(--font-body)] text-base md:text-lg text-[var(--color-secondary)] leading-relaxed">
+        Sign in to track your projects, review shared files and follow the status of your open requests with our support desk.
+      </p>
+    </div>
+
+    <!-- Signed-out state -->
+    <div id="cp-signed-out" class="mt-10 grid gap-8 lg:grid-cols-2">
+
+      <!-- Sign-in card -->
+      <div class="rounded-[var(--radius-card)] bg-[var(--color-surface)] p-6 md:p-8 shadow-[var(--shadow-md)]">
+        <h2 class="font-[var(--font-heading)] text-xl md:text-2xl text-[var(--color-ink)]">
+          Sign in to your account
+        </h2>
+        <p class="mt-3 font-[var(--font-body)] text-sm md:text-base text-[var(--color-secondary)] leading-relaxed">
+          Use the email address registered with your Sayyedinfotech account.
+        </p>
+
+        <form id="cp-signin-form" class="mt-6 space-y-5" novalidate>
+          <div>
+            <label for="cp-email" class="block font-[var(--font-body)] text-sm font-medium text-[var(--color-ink)]">
+              Email address
+            </label>
+            <input
+              id="cp-email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              required
+              placeholder="you@company.com"
+              class="mt-2 block w-full rounded-[var(--radius-control)] border border-[var(--color-border)] bg-[var(--color-surface)] px-4 py-3 font-[var(--font-body)] text-base text-[var(--color-ink)] placeholder:text-[var(--color-secondary)] focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] focus-visible:ring-offset-2"
+            />
+          </div>
+
+          <div>
+            <label for="cp-password" class="block font-[var(--font-body)] text-sm font-medium text-[var(--color-ink)]">
+              Password
+            </label>
+            <input
+              id="cp-password"
+              name="password"
+              type="password"
+              autocomplete="current-password"
+              required
+              placeholder="Enter your password"
+              class="mt-2 block w-full rounded-[var(--radius-control)] border border-[var(--color-border)] bg-[var(--color-surface)] px-4 py-3 font-[var(--font-body)] text-base text-[var(--color-ink)] placeholder:text-[var(--color-secondary)] focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] focus-visible:ring-offset-2"
+            />
+          </div>
+
+          <p id="cp-signin-error" class="hidden font-[var(--font-body)] text-sm text-[var(--color-primary)]" role="alert">
+            Please enter both your email address and password.
+          </p>
+
+          <button
+            type="submit"
+            class="inline-flex min-h-[44px] cursor-pointer items-center justify-center rounded-[var(--radius-control)] bg-[var(--color-primary)] px-6 py-3 font-[var(--font-body)] text-base font-medium text-[var(--color-on-primary)] transition-colors duration-200 hover:bg-[var(--color-accent)] focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] focus-visible:ring-offset-2 active:bg-[var(--color-secondary)] disabled:cursor-not-allowed disabled:opacity-60"
+          >
+            Sign in
+          </button>
+        </form>
+
+        <p class="mt-6 font-[var(--font-body)] text-sm text-[var(--color-secondary)] leading-relaxed">
+          Need help getting in? Visit our
+          <a href="./support.html" class="font-medium text-[var(--color-primary)] underline underline-offset-2 hover:text-[var(--color-accent)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] focus-visible:ring-offset-2">Support desk</a>
+          or
+          <a href="./contact.html" class="font-medium text-[var(--color-primary)] underline underline-offset-2 hover:text-[var(--color-accent)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] focus-visible:ring-offset-2">contact us</a>.
+        </p>
+      </div>
+
+      <!-- What's inside -->
+      <div class="rounded-[var(--radius-card)] bg-[var(--color-surface)] p-6 md:p-8 shadow-[var(--shadow-md)]">
+        <h2 class="font-[var(--font-heading)] text-xl md:text-2xl text-[var(--color-ink)]">
+          What you can do here
+        </h2>
+        <ul class="mt-6 space-y-5">
+          <li class="flex gap-4">
+            <span class="mt-0.5 inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-[var(--radius-control)] bg-[var(--color-surface)] text-[var(--color-primary)]">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 7h18M6 12h12M9 17h6"></path>
+              </svg>
+            </span>
+            <div>
+              <p class="font-[var(--font-body)] text-base font-medium text-[var(--color-ink)]">Track project progress</p>
+              <p class="mt-1 font-[var(--font-body)] text-sm text-[var(--color-secondary)] leading-relaxed">See live status and completion percentage for every active engagement.</p>
+            </div>
+          </li>
+          <li class="flex gap-4">
+            <span class="mt-0.5 inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-[var(--radius-control)] bg-[var(--color-surface)] text-[var(--color-primary)]">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 3v5h5M6 3h8l6 6v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"></path>
+              </svg>
+            </span>
+            <div>
+              <p class="font-[var(--font-body)] text-base font-medium text-[var(--color-ink)]">Access shared files</p>
+              <p class="mt-1 font-[var(--font-body)] text-sm text-[var(--color-secondary)] leading-relaxed">Download deliverables, reports and documentation from one place.</p>
+            </div>
+          </li>
+          <li class="flex gap-4">
+            <span class="mt-0.5 inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-[var(--radius-control)] bg-[var(--color-surface)] text-[var(--color-primary)]">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+              </svg>
+            </span>
+            <div>
+              <p class="font-[var(--font-body)] text-base font-medium text-[var(--color-ink)]">Follow support tickets</p>
+              <p class="mt-1 font-[var(--font-body)] text-sm text-[var(--color-secondary)] leading-relaxed">Check the status of requests you have raised with our helpdesk team.</p>
+            </div>
+          </li>
+        </ul>
+
+        <div class="mt-8 border-t border-[var(--color-border)] pt-6">
+          <a
+            href="./support.html"
+            class="inline-flex min-h-[44px] cursor-pointer items-center justify-center rounded-[var(--radius-control)] border border-[var(--color-border)] bg-[var(--color-surface)] px-6 py-3 font-[var(--font-body)] text-base font-medium text-[var(--color-ink)] transition-colors duration-200 hover:bg-[var(--color-surface)] hover:text-[var(--color-primary)] focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] focus-visible:ring-offset-2 active:text-[var(--color-accent)]"
+          >
+            Raise a support ticket
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Signed-in state -->
+    <div id="cp-signed-in" class="mt-10 hidden">
+
+      <!-- Account bar -->
+      <div class="flex flex-wrap items-center justify-between gap-4 rounded-[var(--radius-card)] bg-[var(--color-surface)] p-5 shadow-[var(--shadow-md)]">
+        <div>
+          <p class="font-[var(--font-body)] text-base font-medium text-[var(--color-ink)]" id="cp-user-name">Client</p>
+          <p class="mt-1 font-[var(--font-body)] text-sm text-[var(--color-secondary)]" id="cp-user-company">Company</p>
+        </div>
+        <button
+          id="cp-signout"
+          type="button"
+          class="inline-flex min-h-[44px] cursor-pointer items-center justify-center rounded-[var(--radius-control)] border border-[var(--color-border)] bg-[var(--color-surface)] px-5 py-2.5 font-[var(--font-body)] text-sm font-medium text-[var(--color-ink)] transition-colors duration-200 hover:text-[var(--color-primary)] focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] focus-visible:ring-offset-2 active:text-[var(--color-accent)]"
+        >
+          Sign out
+        </button>
+      </div>
+
+      <!-- Projects -->
+      <div class="mt-8">
+        <h2 class="font-[var(--font-heading)] text-xl md:text-2xl text-[var(--color-ink)]">Your projects</h2>
+        <p class="mt-2 font-[var(--font-body)] text-sm text-[var(--color-secondary)]">
+          Select a project to filter the files listed below.
+        </p>
+        <div id="cp-projects" class="mt-5 grid gap-5 md:grid-cols-2 lg:grid-cols-3"></div>
+      </div>
+
+      <!-- Files -->
+      <div class="mt-10">
+        <h2 class="font-[var(--font-heading)] text-xl md:text-2xl text-[var(--color-ink)]">Shared files</h2>
+        <div class="mt-5 overflow-x-auto rounded-[var(--radius-card)] bg-[var(--color-surface)] shadow-[var(--shadow-md)]">
+          <table class="w-full min-w-[640px] border-collapse text-left">
+            <thead>
+              <tr class="border-b border-[var(--color-border)]">
+                <th scope="col" class="px-5 py-4 font-[var(--font-body)] text-sm font-medium text-[var(--color-secondary)]">File name</th>
+                <th scope="col" class="px-5 py-4 font-[var(--font-body)] text-sm font-medium text-[var(--color-secondary)]">Type</th>
+                <th scope="col" class="px-5 py-4 font-[var(--font-body)] text-sm font-medium text-[var(--color-secondary)]">Size</th>
+                <th scope="col" class="px-5 py-4 font-[var(--font-body)] text-sm font-medium text-[var(--color-secondary)]">Updated</th>
+              </tr>
+            </thead>
+            <tbody id="cp-files-body"></tbody>
+          </table>
+        </div>
+        <p id="cp-files-empty" class="mt-4 hidden font-[var(--font-body)] text-sm text-[var(--color-secondary)]">
+          No files are shared for this project yet.
+        </p>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var section = document.getElementById('client-portal');
+      if (!section) return;
+
+      var signedOut = section.querySelector('#cp-signed-out');
+      var signedIn = section.querySelector('#cp-signed-in');
+      var form = section.querySelector('#cp-signin-form');
+      var emailInput = section.querySelector('#cp-email');
+      var passwordInput = section.querySelector('#cp-password');
+      var errorEl = section.querySelector('#cp-signin-error');
+      var signOutBtn = section.querySelector('#cp-signout');
+      var userNameEl = section.querySelector('#cp-user-name');
+      var userCompanyEl = section.querySelector('#cp-user-company');
+      var projectsEl = section.querySelector('#cp-projects');
+      var filesBody = section.querySelector('#cp-files-body');
+      var filesEmpty = section.querySelector('#cp-files-empty');
+
+      if (!signedOut || !signedIn || !form || !projectsEl || !filesBody) return;
+
+      var portal = null;
+      try {
+        if (typeof useClientPortal === 'function') {
+          portal = useClientPortal();
+        }
+      } catch (e) {
+        portal = null;
+      }
+
+      var state = {
+        isSignedIn: false,
+        user: null,
+        projects: [],
+        files: [],
+        selectedProjectId: null
+      };
+
+      if (portal) {
+        if (typeof portal.isSignedIn === 'boolean') state.isSignedIn = portal.isSignedIn;
+        if (portal.user) state.user = portal.user;
+        if (Array.isArray(portal.projects)) state.projects = portal.projects;
+        if (Array.isArray(portal.files)) state.files = portal.files;
+        if (typeof portal.selectedProjectId === 'string') state.selectedProjectId = portal.selectedProjectId;
+      }
+
+      var STATUS_LABELS = {
+        active: 'Active',
+        review: 'In review',
+        complete: 'Complete'
+      };
+
+      function statusBadgeClass(status) {
+        if (status === 'active') {
+          return 'inline-flex items-center rounded-[var(--radius-control)] bg-[var(--color-surface)] px-3 py-1 font-[var(--font-body)] text-xs font-medium text-[var(--color-primary)] border border-[var(--color-border)]';
+        }
+        if (status === 'review') {
+          return 'inline-flex items-center rounded-[var(--radius-control)] bg-[var(--color-surface)] px-3 py-1 font-[var(--font-body)] text-xs font-medium text-[var(--color-accent)] border border-[var(--color-border)]';
+        }
+        return 'inline-flex items-center rounded-[var(--radius-control)] bg-[var(--color-surface)] px-3 py-1 font-[var(--font-body)] text-xs font-medium text-[var(--color-secondary)] border border-[var(--color-border)]';
+      }
+
+      function renderProjects() {
+        projectsEl.innerHTML = '';
+        if (state.projects.length === 0) {
+          var empty = document.createElement('p');
+          empty.className = 'font-[var(--font-body)] text-sm text-[var(--color-secondary)]';
+          empty.textContent = 'No projects are linked to this account yet.';
+          projectsEl.appendChild(empty);
+          return;
+        }
+
+        state.projects.forEach(function (project) {
+          if (!project || typeof project !== 'object') return;
+          var id = typeof project.id === 'string' ? project.id : '';
+          var name = typeof project.name === 'string' ? project.name : 'Project';
+          var status = typeof project.status === 'string' ? project.status : 'active';
+          var progress = typeof project.progress === 'number' ? project.progress : 0;
+          if (progress < 0) progress = 0;
+          if (progress > 100) progress = 100;
+          var updatedAt = typeof project.updatedAt === 'string' ? project.updatedAt : '';
+          var isSelected = state.selectedProjectId === id;
+
+          var card = document.createElement('button');
+          card.type = 'button';
+          card.setAttribute('data-project-id', id);
+          card.className = 'block w-full cursor-pointer rounded-[var(--radius-card)] bg-[var(--color-surface)] p-5 text-left shadow-[var(--shadow-md)] transition-colors duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] focus-visible:ring-offset-2' + (isSelected ? ' ring-2 ring-[var(--color-primary)]' : '');
+
+          var head = document.createElement('div');
+          head.className = 'flex items-start justify-between gap-3';
+
+          var title = document.createElement('p');
+          title.className = 'font-[var(--font-heading)] text-lg text-[var(--color-ink)]';
+          title.textContent = name;
+          head.appendChild(title);
+
+          var badge = document.createElement('span');
+          badge.className = statusBadgeClass(status);
+          badge.textContent = STATUS_LABELS[status] || 'Active';
+          head.appendChild(badge);
+
+          card.appendChild(head);
+
+          var barWrap = document.createElement('div');
+          barWrap.className = 'mt-4 h-2 w-full overflow-hidden rounded-[var(--radius-control)] bg-[var(--color-border)]';
+
+          var bar = document.createElement('div');
+          bar.className = 'h-full rounded-[var(--radius-control)] bg-[var(--color-primary)]';
+          bar.style.width = progress + '%';
+          barWrap.appendChild(bar);
+          card.appendChild(barWrap);
+
+          var meta = document.createElement('p');
+          meta.className = 'mt-3 font-[var(--font-body)] text-sm text-[var(--color-secondary)]';
+          meta.textContent = progress + '% complete' + (updatedAt ? ' \u00b7 Updated ' + updatedAt : '');
+          card.appendChild(meta);
+
+          projectsEl.appendChild(card);
+        });
+      }
+
+      function renderFiles() {
+        filesBody.innerHTML = '';
+        var rows = state.files;
+        if (state.selectedProjectId) {
+          rows = rows.filter(function (f) {
+            return f && typeof f === 'object' && typeof f.projectId === 'string' && f.projectId === state.selectedProjectId;
+          });
+          if (rows.length === 0) {
+            rows = state.files;
+          }
+        }
+
+        if (rows.length === 0) {
+          if (filesEmpty) filesEmpty.classList.remove('hidden');
+          return;
+        }
+        if (filesEmpty) filesEmpty.classList.add('hidden');
+
+        rows.forEach(function (file) {
+          if (!file || typeof file !== 'object') return;
+          var tr = document.createElement('tr');
+          tr.className = 'border-b border-[var(--color-border)] last:border-b-0';
+
+          var name = typeof file.name === 'string' ? file.name : 'Untitled';
+          var kind = typeof file.kind === 'string' ? file.kind : 'File';
+          var size = typeof file.size === 'string' ? file.size : '\u2014';
+          var updatedAt = typeof file.updatedAt === 'string' ? file.updatedAt : '\u2014';
+
+          [name, kind, size, updatedAt].forEach(function (value, index) {
+            var td = document.createElement('td');
+            td.className = 'px-5 py-4 font-[var(--font-body)] text-sm ' + (index === 0 ? 'font-medium text-[var(--color-ink)]' : 'text-[var(--color-secondary)]');
+            td.textContent = value;
+            tr.appendChild(td);
+          });
+
+          filesBody.appendChild(tr);
+        });
+      }
+
+      function render() {
+        if (state.isSignedIn) {
+          signedOut.classList.add('hidden');
+          signedIn.classList.remove('hidden');
+
+          if (userNameEl) {
+            userNameEl.textContent = state.user && typeof state.user.name === 'string' ? state.user.name : 'Client';
+          }
+          if (userCompanyEl) {
+            userCompanyEl.textContent = state.user && typeof state.user.company === 'string' ? state.user.company : 'Company';
+          }
+
+          renderProjects();
+          renderFiles();
+        } else {
+          signedIn.classList.add('hidden');
+          signedOut.classList.remove('hidden');
+        }
+      }
+
+      if (form) {
+        form.addEventListener('submit', function (event) {
+          event.preventDefault();
+          var email = emailInput ? emailInput.value.trim() : '';
+          var password = passwordInput ? passwordInput.value : '';
+
+          if (!email || !password) {
+            if (errorEl) errorEl.classList.remove('hidden');
+            return;
+          }
+          if (errorEl) errorEl.classList.add('hidden');
+
+          if (portal && typeof portal.signIn === 'function') {
+            try {
+              portal.signIn(email, password);
+            } catch (e) {
+              /* noop */
+            }
+          }
+
+          state.isSignedIn = true;
+          if (!state.user) {
+            state.user = {
+              id: 'client-1',
+              name: email.split('@')[0] || 'Client',
+              company: 'Your company',
+              email: email
+            };
+          }
+          render();
+        });
+      }
+
+      if (signOutBtn) {
+        signOutBtn.addEventListener('click', function () {
+          if (portal && typeof portal.signOut === 'function') {
+            try {
+              portal.signOut();
+            } catch (e) {
+              /* noop */
+            }
+          }
+          state.isSignedIn = false;
+          state.user = null;
+          state.selectedProjectId = null;
+          render();
+        });
+      }
+
+      if (projectsEl) {
+        projectsEl.addEventListener('click', function (event) {
+          var target = event.target;
+          while (target && target !== projectsEl && !target.getAttribute('data-project-id')) {
+            target = target.parentElement;
+          }
+          if (!target || target === projectsEl) return;
+          var id = target.getAttribute('data-project-id');
+          if (!id) return;
+
+          state.selectedProjectId = id;
+          if (portal && typeof portal.selectProject === 'function') {
+            try {
+              portal.selectProject(id);
+            } catch (e) {
+              /* noop */
+            }
+          }
+          renderProjects();
+          renderFiles();
+        });
+      }
+
+      render();
+    });
+  </script>
+</section></div>
+      </div>
+  </div>
+</div>
+<div data-tt-component="Footer" data-tt-file="src/components/Footer.html" style="display:contents">
+<footer id="footer" class="w-full bg-[var(--color-surface)] border-t border-[var(--color-border)]">
+  <div class="mx-auto max-w-6xl px-6 py-12 md:py-16">
+
+    <!-- Top: brand + link columns -->
+    <div class="grid grid-cols-1 gap-10 md:grid-cols-12 md:gap-8">
+
+      <!-- Brand + service summary -->
+      <div class="md:col-span-5 lg:col-span-4">
+        <a href="./index.html" class="inline-block text-[var(--color-ink)] font-[var(--font-heading)] text-xl tracking-tight">
+          Sayyedinfotech
+        </a>
+        <p class="mt-4 text-sm leading-relaxed text-[var(--color-secondary)] max-w-xs">
+          IT services for international clients
+        </p>
+        <p class="mt-3 text-sm leading-relaxed text-[var(--color-secondary)] max-w-xs">
+          Online Business Project
+        </p>
+
+        <!-- Service summary line -->
+        <p class="mt-6 text-xs leading-relaxed text-[var(--color-secondary)] max-w-xs">
+          IT support and helpdesk, network setup and monitoring, AI chatbots and automation, cybersecurity and cloud services.
+        </p>
+      </div>
+
+      <!-- Destination links -->
+      <nav class="md:col-span-7 lg:col-span-8" aria-label="Footer navigation">
+        <div class="grid grid-cols-2 gap-x-8 gap-y-3 sm:grid-cols-3">
+
+          <a href="./index.html"
+             class="text-sm text-[var(--color-secondary)] hover:text-[var(--color-primary)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-accent)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--color-surface)] rounded-[var(--radius-control)] transition-colors duration-150">
+            Home
+          </a>
+
+          <a href="./services.html"
+             class="text-sm text-[var(--color-secondary)] hover:text-[var(--color-primary)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-accent)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--color-surface)] rounded-[var(--radius-control)] transition-colors duration-150">
+            Services
+          </a>
+
+          <a href="./support.html"
+             class="text-sm text-[var(--color-secondary)] hover:text-[var(--color-primary)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-accent)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--color-surface)] rounded-[var(--radius-control)] transition-colors duration-150">
+            Support
+          </a>
+
+          <a href="./ai-assistant.html"
+             class="text-sm text-[var(--color-secondary)] hover:text-[var(--color-primary)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-accent)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--color-surface)] rounded-[var(--radius-control)] transition-colors duration-150">
+            AI Assistant
+          </a>
+
+          <a href="./client-portal.html"
+             class="text-sm text-[var(--color-secondary)] hover:text-[var(--color-primary)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-accent)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--color-surface)] rounded-[var(--radius-control)] transition-colors duration-150">
+            Client Portal
+          </a>
+
+          <a href="./book-a-call.html"
+             class="text-sm text-[var(--color-secondary)] hover:text-[var(--color-primary)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-accent)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--color-surface)] rounded-[var(--radius-control)] transition-colors duration-150">
+            Book a Call
+          </a>
+
+          <a href="./contact.html"
+             class="text-sm text-[var(--color-secondary)] hover:text-[var(--color-primary)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-accent)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--color-surface)] rounded-[var(--radius-control)] transition-colors duration-150">
+            Contact
+          </a>
+
+        </div>
+
+        <!-- Timezone / communication reassurance -->
+        <p class="mt-8 text-xs leading-relaxed text-[var(--color-secondary)]">
+          Working across time zones — we reply within one business day.
+        </p>
+      </nav>
+
+    </div>
+
+    <!-- Bottom: copyright -->
+    <div class="mt-10 pt-6 border-t border-[var(--color-border)] flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+      <p class="text-xs text-[var(--color-secondary)]">
+        &copy; <span id="footer-year">2025</span> Sayyedinfotech. All rights reserved.
+      </p>
+      <p class="text-xs text-[var(--color-secondary)]">
+        Online Business Project — IT services for international clients
+      </p>
+    </div>
+
+  </div>
+</footer>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    var footer = document.getElementById('footer');
+    if (!footer) return;
+
+    var yearEl = footer.querySelector('#footer-year');
+    if (yearEl) {
+      yearEl.textContent = String(new Date().getFullYear());
+    }
+  });
+</script>
+</div>
+<div data-tt-component="AiChatDrawer" data-tt-file="src/components/AiChatDrawer.html" style="display:contents">
+<section class="hidden" aria-hidden="true" id="aichatdrawer">
+  <div id="ai-chat-drawer-backdrop" class="fixed inset-0 z-50 bg-[var(--color-ink)]/40 opacity-0 transition-opacity duration-200" data-state="closed"></div>
+
+  <aside id="ai-chat-drawer-panel" role="dialog" aria-modal="true" aria-labelledby="ai-chat-drawer-title"
+    class="fixed right-0 top-0 z-50 flex h-full w-full max-w-md translate-x-full flex-col bg-[var(--color-surface)] shadow-[var(--shadow-md,0_10px_30px_rgba(28,26,23,0.15))] transition-transform duration-300 ease-out"
+    data-state="closed">
+
+    <header class="flex items-start justify-between gap-4 border-b border-[var(--color-border)] px-5 py-4">
+      <div class="min-w-0">
+        <h2 id="ai-chat-drawer-title" class="font-[var(--font-heading)] text-lg text-[var(--color-ink)]">
+          AI assistant
+        </h2>
+        <p class="mt-1 text-sm text-[var(--color-ink)]/70">
+          Ask about our AI project work or hand off to a human.
+        </p>
+      </div>
+      <button type="button" id="ai-chat-drawer-close" aria-label="Close AI assistant"
+        class="inline-flex h-11 w-11 shrink-0 cursor-pointer items-center justify-center rounded-[var(--radius-control,8px)] text-[var(--color-ink)] transition-colors duration-150 hover:bg-[var(--color-border)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] active:scale-95">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </header>
+
+    <div id="ai-chat-drawer-log" class="flex-1 space-y-3 overflow-y-auto px-5 py-4" aria-live="polite" aria-label="Conversation">
+      <div class="max-w-[85%] rounded-[var(--radius-card,12px)] bg-[var(--color-border)]/50 px-4 py-3">
+        <p class="text-sm leading-relaxed text-[var(--color-ink)]">
+          Hi, I am the Sayyedinfotech assistant. I can help with our AI project work, or connect you with a person.
+        </p>
+      </div>
+    </div>
+
+    <div id="ai-chat-drawer-handoff" class="hidden border-t border-[var(--color-border)] px-5 py-3">
+      <p class="text-sm text-[var(--color-ink)]/70">
+        A human agent will continue this conversation. You can also
+        <a href="./support.html" class="font-medium text-[var(--color-primary)] underline underline-offset-2 hover:text-[var(--color-accent)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)]">raise a support ticket</a>.
+      </p>
+    </div>
+
+    <form id="ai-chat-drawer-form" class="border-t border-[var(--color-border)] px-5 py-4" novalidate>
+      <label for="ai-chat-drawer-input" class="mb-2 block text-sm font-medium text-[var(--color-ink)]">
+        Your message
+      </label>
+      <div class="flex items-end gap-2">
+        <textarea id="ai-chat-drawer-input" name="message" rows="2" required
+          placeholder="Type your message..."
+          class="min-h-[44px] w-full resize-none rounded-[var(--radius-control,8px)] border border-[var(--color-border)] bg-[var(--color-surface)] px-3 py-2 text-sm text-[var(--color-ink)] placeholder:text-[var(--color-ink)]/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)]"></textarea>
+        <button type="submit" id="ai-chat-drawer-send"
+          class="inline-flex h-11 shrink-0 cursor-pointer items-center justify-center gap-2 rounded-[var(--radius-control,8px)] bg-[var(--color-primary)] px-4 text-sm font-medium text-[var(--color-on-primary,#FFFFFF)] transition-colors duration-150 hover:bg-[var(--color-accent)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--color-surface)] active:scale-95 disabled:cursor-not-allowed disabled:opacity-60">
+          <span id="ai-chat-drawer-send-label">Send</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="22" y1="2" x2="11" y2="13"></line>
+            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+          </svg>
+        </button>
+      </div>
+      <div class="mt-3 flex flex-wrap items-center justify-between gap-2">
+        <button type="button" id="ai-chat-drawer-handoff-btn"
+          class="cursor-pointer rounded-[var(--radius-control,8px)] border border-[var(--color-border)] bg-transparent px-3 py-2 text-sm font-medium text-[var(--color-ink)] transition-colors duration-150 hover:bg-[var(--color-border)]/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] active:scale-95">
+          Talk to a human
+        </button>
+        <a href="./book-a-call.html"
+          class="text-sm font-medium text-[var(--color-primary)] underline underline-offset-2 hover:text-[var(--color-accent)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)]">
+          Book a call
+        </a>
+      </div>
+    </form>
+  </aside>
+</section>
+
+<script>
+  (function () {
+    "use strict";
+
+    var OVERLAY_KEY = "ai_assistant_chat";
+
+    function getOverlayApi() {
+      if (typeof window === "undefined") return null;
+      var api = window.__overlayApi || window.overlayApi || null;
+      if (api && typeof api.isOverlayOpen === "function" && typeof api.closeOverlay === "function") {
+        return api;
+      }
+      return null;
+    }
+
+    function boot() {
+      var section = document.getElementById("ai-chat-drawer");
+      if (!section) return;
+
+      var backdrop = document.getElementById("ai-chat-drawer-backdrop");
+      var panel = document.getElementById("ai-chat-drawer-panel");
+      var closeBtn = document.getElementById("ai-chat-drawer-close");
+      var form = document.getElementById("ai-chat-drawer-form");
+      var input = document.getElementById("ai-chat-drawer-input");
+      var sendBtn = document.getElementById("ai-chat-drawer-send");
+      var sendLabel = document.getElementById("ai-chat-drawer-send-label");
+      var log = document.getElementById("ai-chat-drawer-log");
+      var handoffBtn = document.getElementById("ai-chat-drawer-handoff-btn");
+      var handoffNote = document.getElementById("ai-chat-drawer-handoff");
+
+      if (!backdrop || !panel || !closeBtn || !form || !input || !sendBtn || !log) return;
+
+      var isOpen = false;
+      var busy = false;
+
+      function setOpen(open) {
+        isOpen = open;
+        if (open) {
+          section.classList.remove("hidden");
+          section.setAttribute("aria-hidden", "false");
+          backdrop.setAttribute("data-state", "open");
+          panel.setAttribute("data-state", "open");
+          backdrop.classList.remove("opacity-0");
+          panel.classList.remove("translate-x-full");
+          window.requestAnimationFrame(function () {
+            if (input && typeof input.focus === "function") input.focus();
+          });
+        } else {
+          backdrop.setAttribute("data-state", "closed");
+          panel.setAttribute("data-state", "closed");
+          backdrop.classList.add("opacity-0");
+          panel.classList.add("translate-x-full");
+          window.setTimeout(function () {
+            if (!isOpen) {
+              section.classList.add("hidden");
+              section.setAttribute("aria-hidden", "true");
+            }
+          }, 300);
+        }
+      }
+
+      function close() {
+        var api = getOverlayApi();
+        if (api && typeof api.closeOverlay === "function") {
+          api.closeOverlay(OVERLAY_KEY);
+        }
+        setOpen(false);
+      }
+
+      function appendMessage(text, role) {
+        var wrap = document.createElement("div");
+        wrap.className = role === "user"
+          ? "ml-auto max-w-[85%] rounded-[var(--radius-card,12px)] bg-[var(--color-primary)] px-4 py-3"
+          : "max-w-[85%] rounded-[var(--radius-card,12px)] bg-[var(--color-border)]/50 px-4 py-3";
+        var p = document.createElement("p");
+        p.className = role === "user"
+          ? "text-sm leading-relaxed text-[var(--color-on-primary,#FFFFFF)]"
+          : "text-sm leading-relaxed text-[var(--color-ink)]";
+        p.textContent = text;
+        wrap.appendChild(p);
+        log.appendChild(wrap);
+        log.scrollTop = log.scrollHeight;
+      }
+
+      function setBusy(value) {
+        busy = value;
+        sendBtn.disabled = value;
+        input.disabled = value;
+        if (sendLabel) sendLabel.textContent = value ? "Sending..." : "Send";
+      }
+
+      closeBtn.addEventListener("click", close);
+
+      backdrop.addEventListener("click", close);
+
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape" && isOpen) close();
+      });
+
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+        if (busy) return;
+        var value = (input.value || "").trim();
+        if (!value) return;
+        appendMessage(value, "user");
+        input.value = "";
+        setBusy(true);
+        window.setTimeout(function () {
+          setBusy(false);
+          appendMessage("Thanks. A Sayyedinfotech specialist will follow up shortly.", "assistant");
+        }, 600);
+      });
+
+      if (handoffBtn) {
+        handoffBtn.addEventListener("click", function () {
+          if (handoffNote) handoffNote.classList.remove("hidden");
+          appendMessage("Connecting you with a human agent...", "assistant");
+        });
+      }
+
+      var api = getOverlayApi();
+      if (api && typeof api.isOverlayOpen === "function" && api.isOverlayOpen(OVERLAY_KEY)) {
+        setOpen(true);
+      } else {
+        setOpen(false);
+      }
+    }
+
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", boot);
+    } else {
+      boot();
+    }
+  })();
+</script>
+</div>
+<div data-tt-component="TicketQuickRaise" data-tt-file="src/components/TicketQuickRaise.html" style="display:contents">
+<section class="hidden fixed inset-0 z-50 flex items-center justify-center p-4" aria-labelledby="quick-raise-title" role="dialog" aria-modal="true" id="ticketquickraise">
+  <!-- Backdrop -->
+  <div class="absolute inset-0 bg-[var(--color-ink)]/40 backdrop-blur-[2px]" data-overlay-backdrop></div>
+
+  <!-- Modal panel -->
+  <div class="relative w-full max-w-lg rounded-[var(--radius-panel)] bg-[var(--color-surface)] shadow-[var(--shadow-lg)] border border-[var(--color-border)]">
+    <!-- Header -->
+    <div class="flex items-start justify-between border-b border-[var(--color-border)] px-6 py-5">
+      <div>
+        <h2 id="quick-raise-title" class="font-[var(--font-heading)] text-xl text-[var(--color-ink)]">Raise a support ticket</h2>
+        <p class="mt-1 text-sm text-[var(--color-secondary)]">Tell us what you need and we’ll get back to you.</p>
+      </div>
+      <button type="button" class="flex h-9 w-9 items-center justify-center rounded-[var(--radius-control)] text-[var(--color-secondary)] transition-colors duration-150 hover:bg-[var(--color-border)] hover:text-[var(--color-ink)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--color-surface)]" data-overlay-close aria-label="Close dialog">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Form -->
+    <form id="quick-raise-form" class="px-6 py-5" novalidate>
+      <div class="space-y-4">
+        <!-- Subject -->
+        <div>
+          <label for="qr-subject" class="mb-1 block text-sm font-medium text-[var(--color-ink)]">Subject</label>
+          <input id="qr-subject" name="subject" type="text" required placeholder="Brief summary of the issue"
+            class="w-full rounded-[var(--radius-control)] border border-[var(--color-border)] bg-[var(--color-surface)] px-3 py-2 text-sm text-[var(--color-ink)] placeholder-[var(--color-secondary)] transition-colors duration-150 focus:border-[var(--color-primary)] focus:outline-none focus:ring-2 focus:ring-[var(--color-primary)]/30" />
+        </div>
+
+        <!-- Category -->
+        <div>
+          <label for="qr-category" class="mb-1 block text-sm font-medium text-[var(--color-ink)]">Category</label>
+          <select id="qr-category" name="category"
+            class="w-full rounded-[var(--radius-control)] border border-[var(--color-border)] bg-[var(--color-surface)] px-3 py-2 text-sm text-[var(--color-ink)] transition-colors duration-150 focus:border-[var(--color-primary)] focus:outline-none focus:ring-2 focus:ring-[var(--color-primary)]/30">
+            <option value="">Select a category</option>
+            <option value="hardware">Hardware</option>
+            <option value="software">Software</option>
+            <option value="network">Network</option>
+            <option value="security">Security</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+
+        <!-- Priority -->
+        <div>
+          <span class="mb-1 block text-sm font-medium text-[var(--color-ink)]">Priority</span>
+          <div class="flex flex-wrap gap-2" role="radiogroup" aria-label="Priority">
+            <label class="flex cursor-pointer items-center gap-2 rounded-[var(--radius-control)] border border-[var(--color-border)] bg-[var(--color-surface)] px-3 py-1.5 text-sm text-[var(--color-ink)] transition-colors duration-150 has-[:checked]:border-[var(--color-primary)] has-[:checked]:bg-[var(--color-primary)]/10">
+              <input type="radio" name="priority" value="low" class="accent-[var(--color-primary)]" />
+              Low
+            </label>
+            <label class="flex cursor-pointer items-center gap-2 rounded-[var(--radius-control)] border border-[var(--color-border)] bg-[var(--color-surface)] px-3 py-1.5 text-sm text-[var(--color-ink)] transition-colors duration-150 has-[:checked]:border-[var(--color-primary)] has-[:checked]:bg-[var(--color-primary)]/10">
+              <input type="radio" name="priority" value="medium" class="accent-[var(--color-primary)]" checked />
+              Medium
+            </label>
+            <label class="flex cursor-pointer items-center gap-2 rounded-[var(--radius-control)] border border-[var(--color-border)] bg-[var(--color-surface)] px-3 py-1.5 text-sm text-[var(--color-ink)] transition-colors duration-150 has-[:checked]:border-[var(--color-primary)] has-[:checked]:bg-[var(--color-primary)]/10">
+              <input type="radio" name="priority" value="high" class="accent-[var(--color-primary)]" />
+              High
+            </label>
+            <label class="flex cursor-pointer items-center gap-2 rounded-[var(--radius-control)] border border-[var(--color-border)] bg-[var(--color-surface)] px-3 py-1.5 text-sm text-[var(--color-ink)] transition-colors duration-150 has-[:checked]:border-[var(--color-primary)] has-[:checked]:bg-[var(--color-primary)]/10">
+              <input type="radio" name="priority" value="urgent" class="accent-[var(--color-primary)]" />
+              Urgent
+            </label>
+          </div>
+        </div>
+
+        <!-- Description -->
+        <div>
+          <label for="qr-description" class="mb-1 block text-sm font-medium text-[var(--color-ink)]">Description</label>
+          <textarea id="qr-description" name="description" rows="3" required placeholder="Describe what’s happening, any error messages, and what you’ve already tried."
+            class="w-full resize-y rounded-[var(--radius-control)] border border-[var(--color-border)] bg-[var(--color-surface)] px-3 py-2 text-sm text-[var(--color-ink)] placeholder-[var(--color-secondary)] transition-colors duration-150 focus:border-[var(--color-primary)] focus:outline-none focus:ring-2 focus:ring-[var(--color-primary)]/30"></textarea>
+        </div>
+      </div>
+
+      <!-- Actions -->
+      <div class="mt-6 flex flex-col-reverse gap-3 sm:flex-row sm:justify-end">
+        <button type="button" class="inline-flex items-center justify-center rounded-[var(--radius-control)] border border-[var(--color-border)] bg-transparent px-4 py-2 text-sm font-medium text-[var(--color-ink)] transition-colors duration-150 hover:bg-[var(--color-border)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--color-surface)]" data-overlay-close>
+          Cancel
+        </button>
+        <button type="submit" class="inline-flex items-center justify-center rounded-[var(--radius-control)] bg-[var(--color-primary)] px-4 py-2 text-sm font-medium text-[var(--color-on-primary)] transition-colors duration-150 hover:bg-[var(--color-accent)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--color-surface)] active:scale-[0.98]" data-submit-btn>
+          <span data-btn-label>Submit ticket</span>
+          <svg data-spinner class="ml-2 hidden h-4 w-4 animate-spin" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4" class="opacity-25"></circle>
+            <path d="M4 12a8 8 0 018-8v4a4 4 0 00-4 4H4z" fill="currentColor" class="opacity-75"></path>
+          </svg>
+        </button>
+      </div>
+    </form>
+
+    <!-- Success message (hidden initially) -->
+    <div data-success-message class="hidden px-6 pb-6 text-center">
+      <div class="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-[var(--color-primary)]/10">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--color-primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="20 6 9 17 4 12"></polyline>
+        </svg>
+      </div>
+      <p class="mt-3 text-sm font-medium text-[var(--color-ink)]">Ticket submitted</p>
+      <p class="mt-1 text-sm text-[var(--color-secondary)]">We’ve received your request and will follow up shortly.</p>
+    </div>
+  </div>
+</section>
+
+<script>
+  (function () {
+    var SECTION_ID = 'ticket-quick-raise';
+    var OVERLAY_KEY = 'ticket_quick_raise';
+
+    function getOverlay() {
+      if (typeof window.useOverlay === 'function') {
+        return window.useOverlay();
+      }
+      return null;
+    }
+
+    function getPortal() {
+      if (typeof window.useClientPortal === 'function') {
+        return window.useClientPortal();
+      }
+      return null;
+    }
+
+    function open() {
+      var section = document.getElementById(SECTION_ID);
+      if (!section) return;
+      section.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+      var firstInput = section.querySelector('input, select, textarea');
+      if (firstInput && typeof firstInput.focus === 'function') {
+        setTimeout(function () { firstInput.focus(); }, 50);
+      }
+    }
+
+    function close() {
+      var section = document.getElementById(SECTION_ID);
+      if (!section) return;
+      section.classList.add('hidden');
+      document.body.style.overflow = '';
+      var overlay = getOverlay();
+      if (overlay && typeof overlay.closeOverlay === 'function') {
+        overlay.closeOverlay(OVERLAY_KEY);
+      }
+    }
+
+    function showSuccess() {
+      var section = document.getElementById(SECTION_ID);
+      if (!section) return;
+      var form = section.querySelector('#quick-raise-form');
+      var success = section.querySelector('[data-success-message]');
+      if (form) form.classList.add('hidden');
+      if (success) success.classList.remove('hidden');
+      setTimeout(function () {
+        close();
+        if (form) form.classList.remove('hidden');
+        if (success) success.classList.add('hidden');
+      }, 2200);
+    }
+
+    function handleSubmit(e) {
+      e.preventDefault();
+      var section = document.getElementById(SECTION_ID);
+      if (!section) return;
+      var form = section.querySelector('#quick-raise-form');
+      if (!form) return;
+      var submitBtn = form.querySelector('[data-submit-btn]');
+      var btnLabel = form.querySelector('[data-btn-label]');
+      var spinner = form.querySelector('[data-spinner]');
+
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.classList.add('opacity-70', 'cursor-not-allowed');
+      }
+      if (btnLabel) btnLabel.textContent = 'Submitting...';
+      if (spinner) spinner.classList.remove('hidden');
+
+      setTimeout(function () {
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          submitBtn.classList.remove('opacity-70', 'cursor-not-allowed');
+        }
+        if (btnLabel) btnLabel.textContent = 'Submit ticket';
+        if (spinner) spinner.classList.add('hidden');
+        showSuccess();
+      }, 900);
+    }
+
+    function init() {
+      var section = document.getElementById(SECTION_ID);
+      if (!section) return;
+
+      // Close buttons
+      var closeBtns = section.querySelectorAll('[data-overlay-close]');
+      closeBtns.forEach(function (btn) {
+        btn.addEventListener('click', close);
+      });
+
+      // Backdrop click
+      var backdrop = section.querySelector('[data-overlay-backdrop]');
+      if (backdrop) {
+        backdrop.addEventListener('click', close);
+      }
+
+      // Escape key
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && !section.classList.contains('hidden')) {
+          close();
+        }
+      });
+
+      // Form submit
+      var form = section.querySelector('#quick-raise-form');
+      if (form) {
+        form.addEventListener('submit', handleSubmit);
+      }
+
+      // Focus trap (basic)
+      section.addEventListener('keydown', function (e) {
+        if (e.key !== 'Tab') return;
+        var focusable = section.querySelectorAll('button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])');
+        if (focusable.length === 0) return;
+        var first = focusable[0];
+        var last = focusable[focusable.length - 1];
+        if (e.shiftKey && document.activeElement === first) {
+          e.preventDefault();
+          last.focus();
+        } else if (!e.shiftKey && document.activeElement === last) {
+          e.preventDefault();
+          first.focus();
+        }
+      });
+
+      // Subscribe to overlay state
+      var overlay = getOverlay();
+      if (overlay && typeof overlay.isOverlayOpen === 'function') {
+        if (overlay.isOverlayOpen(OVERLAY_KEY)) {
+          open();
+        }
+        if (typeof overlay.subscribe === 'function') {
+          overlay.subscribe(OVERLAY_KEY, function (isOpen) {
+            if (isOpen) open();
+            else close();
+          });
+        }
+      }
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', init);
+    } else {
+      init();
+    }
+  })();
+</script>
+</div>
+<script>
+  (function () {
+    var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var els = document.querySelectorAll(".reveal, .stagger");
+    if (reduce) { els.forEach(function (el) { el.classList.add("in-view"); }); return; }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add("in-view"); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.2, rootMargin: "0px 0px -10% 0px" });
+    els.forEach(function (el) { io.observe(el); });
+  })();
+</script>
+</body>
+</html>
